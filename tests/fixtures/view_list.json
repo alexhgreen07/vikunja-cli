@@ -1,0 +1,57 @@
+{
+  "items": [
+    {
+      "id": 1,
+      "title": "Kanban",
+      "project_id": 1,
+      "view_kind": "kanban",
+      "filter": {
+        "s": "",
+        "sort_by": "position",
+        "order_by": "asc",
+        "filter": "",
+        "filter_include_nulls": false
+      },
+      "position": 100,
+      "bucket_configuration_mode": "fixed",
+      "bucket_configuration": [
+        {
+          "bucket_id": 1,
+          "title": "To-Do"
+        },
+        {
+          "bucket_id": 2,
+          "title": "Doing"
+        },
+        {
+          "bucket_id": 3,
+          "title": "Done"
+        }
+      ],
+      "default_bucket_id": 1,
+      "done_bucket_id": 3,
+      "updated": "2026-08-27T19:39:56Z",
+      "created": "2026-08-27T19:39:56Z"
+    },
+    {
+      "id": 2,
+      "title": "List",
+      "project_id": 1,
+      "view_kind": "list",
+      "filter": {
+        "s": "",
+        "sort_by": "created",
+        "order_by": "desc",
+        "filter": "",
+        "filter_include_nulls": false
+      },
+      "position": 200,
+      "bucket_configuration_mode": "none",
+      "bucket_configuration": null,
+      "default_bucket_id": 0,
+      "done_bucket_id": 0,
+      "updated": "2026-08-27T19:39:56Z",
+      "created": "2026-08-27T19:39:56Z"
+    }
+  ]
+}

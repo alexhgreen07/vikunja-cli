@@ -1,0 +1,14 @@
+{
+  "error": "unprocessable_entity",
+  "message": "Validation failed for 2 fields",
+  "fields": [
+    {
+      "name": "title",
+      "message": "title is required"
+    },
+    {
+      "name": "description",
+      "message": "description must be a string with at most 100000 characters"
+    }
+  ]
+}

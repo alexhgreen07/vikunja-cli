@@ -1,0 +1,17 @@
+{
+  "$schema": "http://localhost:3456/api/v2/schemas/PaginatedUser.json",
+  "items": [
+    {
+      "id": 2,
+      "name": "Test Bot",
+      "username": "testbot",
+      "bot_owner_id": 1,
+      "created": "2026-08-29T12:24:56Z",
+      "updated": "2026-08-29T12:24:56Z"
+    }
+  ],
+  "total": 1,
+  "page": 1,
+  "per_page": 100,
+  "total_pages": 1
+}

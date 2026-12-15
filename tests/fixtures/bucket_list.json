@@ -1,0 +1,78 @@
+{
+  "items": [
+    {
+      "id": 1,
+      "title": "To-Do",
+      "type": "automatic",
+      "project_id": 1,
+      "taskboard_id": 1,
+      "is_automatic": true,
+      "position": 100,
+      "created": "2026-08-27T19:39:56Z",
+      "updated": "2026-08-27T19:39:56Z",
+      "tasks": [
+        {
+          "id": 1772,
+          "title": "Phase 1.2: Create canned response fixtures for MockClient",
+          "done": false,
+          "priority": 7,
+          "url": "/api/v1/projects/1/tasks/1772"
+        },
+        {
+          "id": 1774,
+          "title": "Phase 1.4: Convert existing tests to use MockClient",
+          "done": false,
+          "priority": 6,
+          "url": "/api/v1/projects/1/tasks/1774"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "Doing",
+      "type": "automatic",
+      "project_id": 1,
+      "taskboard_id": 1,
+      "is_automatic": true,
+      "position": 200,
+      "created": "2026-08-27T19:39:56Z",
+      "updated": "2026-08-27T19:39:56Z",
+      "tasks": [
+        {
+          "id": 1624,
+          "title": "Create test file in scratch/",
+          "done": false,
+          "priority": 5,
+          "url": "/api/v1/projects/1/tasks/1624"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "Done",
+      "type": "automatic",
+      "project_id": 1,
+      "taskboard_id": 1,
+      "is_automatic": true,
+      "position": 300,
+      "created": "2026-08-27T19:39:56Z",
+      "updated": "2026-08-27T19:39:56Z",
+      "tasks": [
+        {
+          "id": 1770,
+          "title": "Phase 1.1: Define MockClient class interface",
+          "done": true,
+          "priority": 9,
+          "url": "/api/v1/projects/1/tasks/1770"
+        },
+        {
+          "id": 1765,
+          "title": "Set up pyvikunja CLI skill workspace",
+          "done": true,
+          "priority": 10,
+          "url": "/api/v1/projects/1/tasks/1765"
+        }
+      ]
+    }
+  ]
+}

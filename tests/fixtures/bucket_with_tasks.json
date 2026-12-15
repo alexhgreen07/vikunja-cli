@@ -1,0 +1,91 @@
+{
+  "id": 1,
+  "title": "To-Do",
+  "project_view_id": 4,
+  "tasks": [
+    {
+      "id": 1775,
+      "title": "Phase 1.5: Add --integration CLI flag to skip server-dependent tests",
+      "description": "<p>Add --integration flag to the test runner so server-dependent tests are skipped by default.</p><p>Implementation:</p><ul><li>Add --integration flag to scripts/tests/cli.py test subcommand or use pytest-style conftest.py conftest for shared fixtures</li><li>When --integration is not passed, all integration tests (marked with @pytest.mark.integration or similar) are skipped</li><li>When --integration is passed, all test layers run (unit + contract + integration)</li><li>Existing server-modifying tests with skip(\"Server-modifying tests disabled\") markers should use the new flag instead of unconditional skip</li></ul><p>Ensure default behavior is safe: running tests should never touch the production server unless --integration is explicitly passed.</p>",
+      "done": false,
+      "done_at": "0001-01-01T00:00:00Z",
+      "due_date": "0001-01-01T00:00:00Z",
+      "reminders": null,
+      "project_id": 1,
+      "repeat_after": 0,
+      "repeat_mode": 0,
+      "priority": 3,
+      "start_date": "0001-01-01T00:00:00Z",
+      "end_date": "0001-01-01T00:00:00Z",
+      "assignees": null,
+      "labels": null,
+      "hex_color": "",
+      "percent_done": 0,
+      "identifier": "Sample content for fixture data.",
+      "index": 1717,
+      "related_tasks": {
+        "subtask": [
+          {
+            "id": 1770,
+            "title": "Implementation and validation plan: pyvikunja integration testing (4-phase proposal)",
+            "description": "<p>Create a full implementation and validation plan for the test improvements outlined in docs/vikunja-integration-testing-proposal.md.</p><p>This epic task tracks the full 4-phase testing strategy:</p><ul><li>Phase 1: Foundation (mock client, fixtures, unit tests)</li><li>Phase 2: Contract Tests (recorded fixtures, response validation)</li><li>Phase 3: Safe Integration Tests (Docker test instance, safe CRUD/bucket/relation tests)</li><li>Phase 4: CI/CD Pipeline (PR checks, Dockerized integration on main)</li></ul><p>See docs/vikunja-integration-testing-proposal.md for full details.</p>",
+            "done": true,
+            "done_at": "2026-08-29T17:34:50Z",
+            "due_date": "0001-01-01T00:00:00Z",
+            "reminders": null,
+            "project_id": 1,
+            "repeat_after": 0,
+            "repeat_mode": 0,
+            "priority": 8,
+            "start_date": "0001-01-01T00:00:00Z",
+            "end_date": "0001-01-01T00:00:00Z",
+            "assignees": null,
+            "labels": null,
+            "hex_color": "",
+            "percent_done": 0,
+            "identifier": "",
+            "index": 1712,
+            "related_tasks": null,
+            "attachments": null,
+            "cover_image_attachment_id": 0,
+            "is_favorite": false,
+            "created": "2026-08-29T17:11:46Z",
+            "updated": "2026-08-29T17:34:50Z",
+            "bucket_id": 0,
+            "position": 0,
+            "reactions": null,
+            "created_by": null
+          }
+        ]
+      },
+      "attachments": null,
+      "cover_image_attachment_id": 0,
+      "is_favorite": false,
+      "created": "2026-08-29T17:12:29Z",
+      "updated": "2026-08-29T17:12:29Z",
+      "bucket_id": 1,
+      "position": 62245902.84057971,
+      "reactions": null,
+      "created_by": {
+        "id": 2,
+        "name": "Test Bot",
+        "username": "testbot",
+        "bot_owner_id": 1,
+        "created": "2026-08-29T12:24:56Z",
+        "updated": "2026-08-29T12:24:56Z"
+      }
+    }
+  ],
+  "limit": 0,
+  "count": 1,
+  "position": 100,
+  "created": "2026-08-27T19:39:56Z",
+  "updated": "2026-08-27T19:39:56Z",
+  "created_by": {
+    "id": 1,
+    "name": "",
+    "username": "testuser",
+    "created": "2026-08-27T19:39:56Z",
+    "updated": "2026-08-27T19:39:56Z"
+  }
+}

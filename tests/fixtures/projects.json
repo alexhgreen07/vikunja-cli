@@ -1,0 +1,269 @@
+[
+  {
+    "id": 1,
+    "title": "Inbox",
+    "description": "",
+    "identifier": "",
+    "hex_color": "",
+    "parent_project_id": 0,
+    "owner": {
+      "id": 1,
+      "name": "",
+      "username": "testuser",
+      "created": "2026-08-27T19:39:56Z",
+      "updated": "2026-08-27T19:39:56Z"
+    },
+    "is_archived": false,
+    "background_information": null,
+    "background_blur_hash": "",
+    "is_favorite": false,
+    "position": 65536,
+    "views": [
+      {
+        "id": 1,
+        "title": "List",
+        "project_id": 1,
+        "view_kind": "list",
+        "filter": {
+          "s": "",
+          "sort_by": null,
+          "order_by": null,
+          "filter": "done = false",
+          "filter_include_nulls": false
+        },
+        "position": 100,
+        "bucket_configuration_mode": "none",
+        "bucket_configuration": null,
+        "default_bucket_id": 0,
+        "done_bucket_id": 0,
+        "updated": "2026-08-27T19:39:56Z",
+        "created": "2026-08-27T19:39:56Z"
+      },
+      {
+        "id": 2,
+        "title": "Gantt",
+        "project_id": 1,
+        "view_kind": "gantt",
+        "filter": null,
+        "position": 200,
+        "bucket_configuration_mode": "none",
+        "bucket_configuration": null,
+        "default_bucket_id": 0,
+        "done_bucket_id": 0,
+        "updated": "2026-08-27T19:39:56Z",
+        "created": "2026-08-27T19:39:56Z"
+      },
+      {
+        "id": 3,
+        "title": "Table",
+        "project_id": 1,
+        "view_kind": "table",
+        "filter": null,
+        "position": 300,
+        "bucket_configuration_mode": "none",
+        "bucket_configuration": null,
+        "default_bucket_id": 0,
+        "done_bucket_id": 0,
+        "updated": "2026-08-27T19:39:56Z",
+        "created": "2026-08-27T19:39:56Z"
+      },
+      {
+        "id": 4,
+        "title": "Kanban",
+        "project_id": 1,
+        "view_kind": "kanban",
+        "filter": {
+          "s": "",
+          "sort_by": [],
+          "order_by": [],
+          "filter": "",
+          "filter_include_nulls": true
+        },
+        "position": 400,
+        "bucket_configuration_mode": "manual",
+        "bucket_configuration": [],
+        "default_bucket_id": 11,
+        "done_bucket_id": 3,
+        "updated": "2026-08-29T12:45:37Z",
+        "created": "2026-08-27T19:39:56Z"
+      }
+    ],
+    "max_permission": null,
+    "created": "2026-08-27T19:39:56Z",
+    "updated": "2026-08-29T19:27:19Z"
+  },
+  {
+    "id": 2,
+    "title": "General",
+    "description": "",
+    "identifier": "",
+    "hex_color": "",
+    "parent_project_id": 0,
+    "owner": {
+      "id": 1,
+      "name": "",
+      "username": "testuser",
+      "created": "2026-08-27T19:39:56Z",
+      "updated": "2026-08-27T19:39:56Z"
+    },
+    "is_archived": false,
+    "background_information": null,
+    "background_blur_hash": "",
+    "is_favorite": false,
+    "position": 131072,
+    "views": [
+      {
+        "id": 9,
+        "title": "List",
+        "project_id": 2,
+        "view_kind": "list",
+        "filter": {
+          "s": "",
+          "sort_by": null,
+          "order_by": null,
+          "filter": "done = false",
+          "filter_include_nulls": false
+        },
+        "position": 100,
+        "bucket_configuration_mode": "none",
+        "bucket_configuration": null,
+        "default_bucket_id": 0,
+        "done_bucket_id": 0,
+        "updated": "2026-08-27T19:40:59Z",
+        "created": "2026-08-27T19:40:59Z"
+      },
+      {
+        "id": 10,
+        "title": "Gantt",
+        "project_id": 2,
+        "view_kind": "gantt",
+        "filter": null,
+        "position": 200,
+        "bucket_configuration_mode": "none",
+        "bucket_configuration": null,
+        "default_bucket_id": 0,
+        "done_bucket_id": 0,
+        "updated": "2026-08-27T19:40:59Z",
+        "created": "2026-08-27T19:40:59Z"
+      },
+      {
+        "id": 11,
+        "title": "Table",
+        "project_id": 2,
+        "view_kind": "table",
+        "filter": null,
+        "position": 300,
+        "bucket_configuration_mode": "none",
+        "bucket_configuration": null,
+        "default_bucket_id": 0,
+        "done_bucket_id": 0,
+        "updated": "2026-08-27T19:40:59Z",
+        "created": "2026-08-27T19:40:59Z"
+      },
+      {
+        "id": 12,
+        "title": "Kanban",
+        "project_id": 2,
+        "view_kind": "kanban",
+        "filter": null,
+        "position": 400,
+        "bucket_configuration_mode": "manual",
+        "bucket_configuration": null,
+        "default_bucket_id": 7,
+        "done_bucket_id": 9,
+        "updated": "2026-08-27T19:40:59Z",
+        "created": "2026-08-27T19:40:59Z"
+      }
+    ],
+    "max_permission": null,
+    "created": "2026-08-27T19:40:59Z",
+    "updated": "2026-08-29T18:56:19Z"
+  },
+  {
+    "id": 3,
+    "title": "pyvikunja-test",
+    "description": "",
+    "identifier": "",
+    "hex_color": "",
+    "parent_project_id": 0,
+    "owner": {
+      "id": 1,
+      "name": "",
+      "username": "testuser",
+      "created": "2026-08-27T19:39:56Z",
+      "updated": "2026-08-27T19:39:56Z"
+    },
+    "is_archived": false,
+    "background_information": null,
+    "background_blur_hash": "",
+    "is_favorite": false,
+    "position": 196608,
+    "views": [
+      {
+        "id": 13,
+        "title": "List",
+        "project_id": 3,
+        "view_kind": "list",
+        "filter": {
+          "s": "",
+          "sort_by": null,
+          "order_by": null,
+          "filter": "done = false",
+          "filter_include_nulls": false
+        },
+        "position": 100,
+        "bucket_configuration_mode": "none",
+        "bucket_configuration": null,
+        "default_bucket_id": 0,
+        "done_bucket_id": 0,
+        "updated": "2026-08-29T18:24:21Z",
+        "created": "2026-08-29T18:24:21Z"
+      },
+      {
+        "id": 14,
+        "title": "Gantt",
+        "project_id": 3,
+        "view_kind": "gantt",
+        "filter": null,
+        "position": 200,
+        "bucket_configuration_mode": "none",
+        "bucket_configuration": null,
+        "default_bucket_id": 0,
+        "done_bucket_id": 0,
+        "updated": "2026-08-29T18:24:21Z",
+        "created": "2026-08-29T18:24:21Z"
+      },
+      {
+        "id": 15,
+        "title": "Table",
+        "project_id": 3,
+        "view_kind": "table",
+        "filter": null,
+        "position": 300,
+        "bucket_configuration_mode": "none",
+        "bucket_configuration": null,
+        "default_bucket_id": 0,
+        "done_bucket_id": 0,
+        "updated": "2026-08-29T18:24:21Z",
+        "created": "2026-08-29T18:24:21Z"
+      },
+      {
+        "id": 16,
+        "title": "Kanban",
+        "project_id": 3,
+        "view_kind": "kanban",
+        "filter": null,
+        "position": 400,
+        "bucket_configuration_mode": "manual",
+        "bucket_configuration": null,
+        "default_bucket_id": 12,
+        "done_bucket_id": 14,
+        "updated": "2026-08-29T18:24:21Z",
+        "created": "2026-08-29T18:24:21Z"
+      }
+    ],
+    "max_permission": null,
+    "created": "2026-08-29T18:24:21Z",
+    "updated": "2026-08-29T18:56:21Z"
+  }
+]

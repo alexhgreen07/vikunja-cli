@@ -1,0 +1,19 @@
+{
+  "health": "OK",
+  "projects_count": 3,
+  "projects": [
+    {
+      "id": 1,
+      "title": "Inbox"
+    },
+    {
+      "id": 2,
+      "title": "General"
+    },
+    {
+      "id": 3,
+      "title": "pyvikunja-test"
+    }
+  ],
+  "authenticated": true
+}

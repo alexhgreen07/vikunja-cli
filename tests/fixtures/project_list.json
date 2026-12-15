@@ -1,0 +1,77 @@
+{
+  "items": [
+    {
+      "id": 1,
+      "title": "Inbox",
+      "description": "",
+      "identifier": "",
+      "hex_color": "",
+      "parent_project_id": 0,
+      "owner": {
+        "id": 1,
+        "name": "",
+        "username": "testuser",
+        "created": "2026-08-27T19:39:56Z",
+        "updated": "2026-08-27T19:39:56Z"
+      },
+      "is_archived": false,
+      "background_information": null,
+      "background_blur_hash": "",
+      "is_favorite": false,
+      "position": 65536,
+      "views": [],
+      "created": "2026-08-27T19:39:56Z",
+      "updated": "2026-08-27T19:39:56Z"
+    },
+    {
+      "id": 2,
+      "title": "Doing",
+      "description": "",
+      "identifier": "",
+      "hex_color": "",
+      "parent_project_id": 0,
+      "owner": {
+        "id": 1,
+        "name": "",
+        "username": "testuser",
+        "created": "2026-08-27T19:39:56Z",
+        "updated": "2026-08-27T19:39:56Z"
+      },
+      "is_archived": false,
+      "background_information": null,
+      "background_blur_hash": "",
+      "is_favorite": false,
+      "position": 131072,
+      "views": [],
+      "created": "2026-08-27T19:39:56Z",
+      "updated": "2026-08-27T19:39:56Z"
+    },
+    {
+      "id": 3,
+      "title": "Done",
+      "description": "",
+      "identifier": "",
+      "hex_color": "",
+      "parent_project_id": 0,
+      "owner": {
+        "id": 1,
+        "name": "",
+        "username": "testuser",
+        "created": "2026-08-27T19:39:56Z",
+        "updated": "2026-08-27T19:39:56Z"
+      },
+      "is_archived": false,
+      "background_information": null,
+      "background_blur_hash": "",
+      "is_favorite": false,
+      "position": 196608,
+      "views": [],
+      "created": "2026-08-27T19:39:56Z",
+      "updated": "2026-08-27T19:39:56Z"
+    }
+  ],
+  "total": 3,
+  "total_pages": 1,
+  "page": 1,
+  "page_size": 50
+}

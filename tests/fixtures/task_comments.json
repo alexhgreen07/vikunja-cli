@@ -1,0 +1,30 @@
+[
+  {
+    "id": 65,
+    "comment": "Sample comment for fixture data.",
+    "author": {
+      "id": 1,
+      "name": "",
+      "username": "testuser",
+      "created": "2026-08-27T19:39:56Z",
+      "updated": "2026-08-27T19:39:56Z"
+    },
+    "reactions": null,
+    "created": "2026-08-29T03:59:58Z",
+    "updated": "2026-08-29T03:59:58Z"
+  },
+  {
+    "id": 66,
+    "comment": "Sample comment for fixture data.",
+    "author": {
+      "id": 1,
+      "name": "",
+      "username": "testuser",
+      "created": "2026-08-27T19:39:56Z",
+      "updated": "2026-08-27T19:39:56Z"
+    },
+    "reactions": null,
+    "created": "2026-08-29T04:01:30Z",
+    "updated": "2026-08-29T04:01:30Z"
+  }
+]

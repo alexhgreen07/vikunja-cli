@@ -1,0 +1,32 @@
+# Vikunja Test Container — ephemeral, SQLite-backed
+#
+# Usage:
+# docker compose -f docker-compose.test.yml up -d # start
+# docker compose -f docker-compose.test.yml down # stop + remove
+
+services:
+  vikunja:
+    image: vikunja/vikunja:latest
+    container_name: vikunja-test
+    ports:
+      - "18082:3456"
+    user: "0:0"
+    environment:
+      VIKUNJA_DATABASE_TYPE: sqlite
+      VIKUNJA_DATABASE_PATH: /data/vikunja.db
+      VIKUNJA_SERVICE_PUBLICURL: http://localhost:18082
+      VIKUNJA_JWT_SECRET: test-jwt-secret-for-testing
+      VIKUNJA_SERVICE_SECRET: test-service-secret
+      VIKUNJA_FILES_STORAGE_TYPE: local
+      VIKUNJA_FILES_STORAGE_PATH: /data/files
+    volumes:
+      - vikunja-test-data:/data
+    healthcheck:
+      test: ["CMD", "/app/vikunja/vikunja", "healthcheck"]
+      interval: 10s
+      timeout: 10s
+      retries: 20
+      start_period: 10s
+
+volumes:
+  vikunja-test-data:

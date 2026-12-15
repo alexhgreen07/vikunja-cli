@@ -1,0 +1,62 @@
+{
+  "id": 1772,
+  "title": "Phase 1.2: Create canned response fixtures for MockClient",
+  "description": "<p>Create scripts/tests/fixtures/ with JSON files containing canned API responses that MockClient will return.</p>",
+  "done": false,
+  "priority": 7,
+  "due_date": null,
+  "task_list_identifier": "",
+  "parent_task_id": 0,
+  "repeat_rules": null,
+  "project_id": 1,
+  "bucket_id": 0,
+  "taskboard_id": 0,
+  "created": "2026-08-29T17:12:03Z",
+  "updated": "2026-08-29T18:15:16Z",
+  "closed_at": null,
+  "url": "/api/v1/projects/1/tasks/1772",
+  "relations": {
+    "parent": {
+      "id": 1000,
+      "title": "Phase 1: MockClient infrastructure",
+      "description": "<p>Parent task for MockClient development work.</p>",
+      "done": false,
+      "priority": 8,
+      "project_id": 1,
+      "url": "/api/v1/projects/1/tasks/1000"
+    },
+    "children": [
+      {
+        "id": 1772,
+        "title": "Phase 1.2: Create canned response fixtures for MockClient",
+        "done": false,
+        "priority": 7,
+        "url": "/api/v1/projects/1/tasks/1772"
+      },
+      {
+        "id": 1770,
+        "title": "Phase 1.1: Define MockClient class interface",
+        "done": true,
+        "priority": 9,
+        "url": "/api/v1/projects/1/tasks/1770"
+      }
+    ],
+    "blocking": [
+      {
+        "id": 1774,
+        "title": "Phase 1.4: Convert existing tests to use MockClient",
+        "done": false,
+        "priority": 6,
+        "url": "/api/v1/projects/1/tasks/1774"
+      }
+    ],
+    "blocked": [],
+    "related": [],
+    "duplicateof": null,
+    "duplicates": [],
+    "precedes": [],
+    "follows": [],
+    "copiedfrom": null,
+    "copiedto": []
+  }
+}
